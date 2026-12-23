@@ -33,10 +33,9 @@ QUICK_PROMPTS: tuple[tuple[str, str], ...] = (
 )
 
 st.set_page_config(
-    page_title="Enterprise Knowledge & Policy Copilot",
-    page_icon="🤖",
-    layout="wide",
-    initial_sidebar_state="expanded",
+    page_title="VaultIQ | Enterprise RBAC Copilot",
+    page_icon="🛡️",
+    layout="wide"
 )
 
 CUSTOM_CSS = """
@@ -549,6 +548,14 @@ CUSTOM_CSS = """
     [data-testid="stChatInput"] button:hover {
         color: #FFFFFF !important;
     }
+
+    /* Hide Streamlit Deploy button, 3-dots menu, and footer */
+    #MainMenu {visibility: hidden;}
+    header {visibility: hidden;}
+    footer {visibility: hidden;}
+    .stDeployButton {display: none;}
+    [data-testid="stToolbar"] {display: none;}
+
 </style>
 """
 
@@ -586,9 +593,9 @@ def _render_header(user_role: str) -> None:
         <div class="hero-card">
             <div class="hero-top">
                 <div>
-                    <div class="hero-title">Enterprise Knowledge &amp; Policy Copilot</div>
+                    <div class="hero-title">🛡️ VaultIQ</div>
                     <div class="hero-subtitle">
-                        AI-Powered Internal Policy &amp; Compliance Assistant
+                        Enterprise Policy &amp; Access-Control Copilot • Protected by DocShield Guardrails
                     </div>
                 </div>
             </div>
