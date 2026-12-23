@@ -548,14 +548,14 @@ CUSTOM_CSS = """
     [data-testid="stChatInput"] button:hover {
         color: #FFFFFF !important;
     }
-
-    /* Hide Streamlit Deploy button, 3-dots menu, and footer */
+    
+    /* Hide Streamlit Deploy button, 3-dots menu, and footer while keeping sidebar toggle */
     #MainMenu {visibility: hidden;}
-    header {visibility: hidden;}
     footer {visibility: hidden;}
     .stDeployButton {display: none;}
     [data-testid="stToolbar"] {display: none;}
-
+    [data-testid="stHeader"] {background: transparent !important;}
+   
 </style>
 """
 
