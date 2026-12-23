@@ -35,7 +35,8 @@ QUICK_PROMPTS: tuple[tuple[str, str], ...] = (
 st.set_page_config(
     page_title="VaultIQ | Enterprise RBAC Copilot",
     page_icon="🛡️",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
 
 CUSTOM_CSS = """
@@ -553,8 +554,7 @@ CUSTOM_CSS = """
     #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
     .stDeployButton {display: none;}
-    [data-testid="stToolbar"] {display: none;}
-    [data-testid="stHeader"] {background: transparent !important;}
+    [data-testid="stExpandSidebarButton"] {color: #F8FAFC !important; visibility: visible !important;}
    
 </style>
 """
